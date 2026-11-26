@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NOOR Advertising Agency - Premium LED & Sign Board Solutions</title>
     <meta name="description" content="NOOR Advertising Agency - 3D LED Letter Sign Boards, Neon Signs, Acrylic Boards, and Branding Solutions in Daska.">
+    <!-- Google Site Verification Tag -->
     <meta name="google-site-verification" content="SH9JHKOFHirIzTP6k600g8hWWIKQnOlpqxKBDP-4YrE">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <style>
@@ -20,7 +21,6 @@
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-        html { scroll-behavior: smooth; }
         body { background-color: var(--bg-main); color: var(--text-dark); line-height: 1.6; overflow-x: hidden; position: relative; }
 
         /* MOUSE CLICK CIRCLE ANIMATION */
@@ -38,15 +38,6 @@
         @keyframes clickCircleExpand {
             0% { opacity: 1; transform: translate(-50%, -50%) scale(0.2); }
             100% { opacity: 0; transform: translate(-50%, -50%) scale(2.5); }
-        }
-
-        /* CUSTOM TAB / SECTION TRANSITION EFFECT */
-        .tab-transition-enter {
-            animation: tabFadeSlide 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-        }
-        @keyframes tabFadeSlide {
-            0% { opacity: 0; transform: translateY(10px) scale(0.99); }
-            100% { opacity: 1; transform: translateY(0) scale(1); }
         }
 
         /* LEFT SIDEBAR FIXED SOCIAL TABS */
@@ -67,20 +58,16 @@
         /* HEADER & LOGO */
         header {
             background: #ffffff; border-bottom: 1px solid var(--border-color); position: sticky; top: 0; z-index: 1000;
-            padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+            padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.03);
         }
         .logo-box { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-        .logo-img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-yellow); background: #f1f5f9; }
+        .logo-img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-yellow); }
         .logo-text h2 { font-size: 1.15rem; font-weight: 800; color: var(--primary-blue); line-height: 1.1; }
         .logo-text span { font-size: 0.7rem; color: var(--accent-yellow); letter-spacing: 1.5px; font-weight: 700; text-transform: uppercase; }
 
         .nav-links { display: flex; gap: 20px; align-items: center; list-style: none; font-size: 0.95rem; font-weight: 600; }
-        .nav-links a { color: var(--primary-blue); text-decoration: none; transition: 0.3s; position: relative; padding-bottom: 3px; }
-        .nav-links a:hover, .nav-links a.active-nav { color: var(--accent-yellow); }
-        .nav-links a.active-nav::after {
-            content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 2px; background: var(--accent-yellow);
-        }
+        .nav-links a { color: var(--primary-blue); text-decoration: none; transition: 0.3s; }
+        .nav-links a:hover { color: var(--accent-yellow); }
 
         .search-bar { display: flex; align-items: center; background: #f1f5f9; border: 1px solid var(--border-color); border-radius: 20px; padding: 4px 12px; }
         .search-bar input { border: none; background: transparent; outline: none; padding: 6px; font-size: 0.85rem; width: 180px; color: var(--primary-blue); }
@@ -96,29 +83,26 @@
         @media(max-width: 900px) {
             .hero-container { grid-template-columns: 1fr; text-align: center; }
             .hero-btns { justify-content: center; }
-            .nav-links { display: none; }
         }
         .hero-badge { background: #f1f5f9; border: 1px solid var(--border-color); color: var(--primary-blue); padding: 5px 14px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; display: inline-block; margin-bottom: 15px; text-transform: uppercase; }
         .hero-title { font-size: 3rem; font-weight: 900; color: var(--primary-blue); line-height: 1.15; margin-bottom: 1.2rem; }
         .hero-title span { color: var(--accent-yellow); }
         .hero-desc { color: var(--primary-blue); font-size: 1rem; margin-bottom: 2rem; line-height: 1.7; }
-
+        
         .hero-btns { display: flex; gap: 15px; flex-wrap: wrap; align-items: center; }
         .btn-explore { background: var(--primary-blue); color: #fff; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.95rem; transition: 0.3s; display: inline-flex; align-items: center; gap: 8px; }
         .btn-explore:hover { background: var(--accent-yellow); color: var(--primary-blue); }
         .btn-chat-wa { background: #ffffff; color: var(--primary-blue); border: 2px solid var(--border-color); padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.95rem; transition: 0.3s; display: inline-flex; align-items: center; gap: 8px; }
 
         .hero-image-card {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 20px; padding: 15px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.08); border: 2px solid var(--accent-yellow);
-            text-align: center; overflow: hidden; position: relative; height: 380px; display: flex; align-items: center; justify-content: center;
+            background: #ffffff; border-radius: 20px; padding: 15px; box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+            border: 1px solid var(--border-color); text-align: center; overflow: hidden; position: relative; height: 380px; display: flex; align-items: center; justify-content: center;
         }
-        .hero-image-card img { width: 100%; height: 100%; border-radius: 12px; object-fit: cover; position: absolute; inset: 0; transition: opacity 0.8s ease-in-out; opacity: 0; }
+        .hero-image-card img { width: 100%; height: 100%; border-radius: 12px; object-fit: contain; position: absolute; transition: opacity 1s ease-in-out; opacity: 0; }
         .hero-image-card img.active { opacity: 1; }
 
         .container { max-width: 1200px; margin: 0 auto; padding: 1rem 5% 3rem; }
         .bank-card { background: #ffffff; border: 1px solid var(--border-color); border-radius: 16px; padding: 1.8rem; margin-bottom: 2.5rem; box-shadow: 0 4px 20px rgba(0,0,0,0.03); }
-        .bank-item { padding: 8px 12px; background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; margin-top: 8px; }
         .section-title { font-size: 1.6rem; font-weight: 800; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 12px; border-bottom: 2px solid var(--border-color); padding-bottom: 10px; color: var(--primary-blue); }
 
         /* ADMIN PANEL */
@@ -126,12 +110,6 @@
         .admin-box { background: #f8fafc; border: 1px solid var(--border-color); padding: 1.5rem; border-radius: 12px; margin-bottom: 1.5rem; }
         .admin-form input, .admin-form textarea, .admin-form select { width: 100%; padding: 10px; margin-bottom: 12px; background: #fff; border: 1px solid var(--border-color); color: var(--primary-blue); border-radius: 8px; font-size: 0.9rem; }
         .admin-form button { background: var(--primary-blue); color: #fff; border: none; padding: 10px 20px; font-weight: 700; border-radius: 8px; cursor: pointer; }
-        .admin-btn-cancel { background: #64748b !important; margin-left: 8px; }
-        .admin-manage-row { display: flex; justify-content: space-between; align-items: center; background: #fff; border: 1px solid var(--border-color); padding: 8px 12px; border-radius: 8px; font-size: 0.85rem; gap: 10px; }
-        .admin-thumb { width: 48px; height: 36px; object-fit: cover; border-radius: 5px; border: 1px solid var(--border-color); flex-shrink: 0; }
-        .admin-actions { display: flex; gap: 6px; flex-shrink: 0; }
-        .btn-edit-sm { background: #0284c7; color: #fff; border: none; padding: 4px 10px; border-radius: 5px; cursor: pointer; font-size: 0.78rem; }
-        .btn-del-sm { background: #ef4444; color: #fff; border: none; padding: 4px 10px; border-radius: 5px; cursor: pointer; font-size: 0.78rem; }
 
         .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 15px; }
         .stat-card { background: #fff; border: 1px solid var(--border-color); padding: 15px; border-radius: 10px; text-align: center; }
@@ -139,8 +117,8 @@
         .stat-card p { font-size: 0.85rem; color: var(--primary-blue); font-weight: 600; }
 
         .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
-        .product-card {
-            background: #ffffff; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; position: relative;
+        .product-card { 
+            background: #ffffff; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; position: relative; 
             border: 2px solid var(--border-color); box-shadow: 0 4px 12px rgba(0,0,0,0.03); transition: all 0.3s ease;
         }
         .product-card:hover { transform: translateY(-5px); border-color: var(--accent-yellow); box-shadow: 0 8px 20px rgba(212,175,55,0.15); }
@@ -150,7 +128,7 @@
         .product-title { font-size: 1rem; font-weight: 800; color: var(--primary-blue); margin-bottom: 4px; }
         .product-price { font-size: 1.15rem; font-weight: 800; color: var(--accent-yellow); margin-bottom: 6px; }
 
-        .stock-badge { display: inline-block; font-size: 0.7rem; padding: 2px 6px; border-radius: 4px; font-weight: bold; margin-bottom: 6px; margin-right: 4px; }
+        .stock-badge { display: inline-block; font-size: 0.7rem; padding: 2px 6px; border-radius: 4px; font-weight: bold; margin-bottom: 6px; }
         .stock-in { background: #dcfce7; color: #16a34a; border: 1px solid #bbf7d0; }
         .stock-sold { background: #fee2e2; color: #dc2626; border: 1px solid #fecaca; }
 
@@ -187,7 +165,7 @@
     <div id="checkoutModal">
         <div class="modal-box">
             <h3 id="modalProductTitle" style="color: var(--primary-blue); margin-bottom: 10px; font-size: 1.1rem;">Order via WhatsApp</h3>
-            <div style="background: #f8fafc; padding: 10px; border-radius: 8px; border: 1px solid var(--accent-yellow); margin-bottom: 12px; text-align: left; font-size: 0.8rem;" id="modalBankDetails">Easypaisa: 03030623852 (IMTIAZ ASHRAF)</div>
+            <div style="background: #f8fafc; padding: 10px; border-radius: 8px; border: 1px solid var(--accent-yellow); margin-bottom: 12px; text-align: left; font-size: 0.8rem;" id="modalBankDetails"></div>
             <form onsubmit="sendWhatsAppOrder(event)">
                 <input type="text" id="cName" placeholder="Aap Ka Naam" required style="width:100%; padding:8px; margin-bottom:8px; border-radius:6px; border:1px solid var(--border-color); font-size:0.85rem;">
                 <input type="text" id="cPhone" placeholder="WhatsApp Phone Number" required style="width:100%; padding:8px; margin-bottom:12px; border-radius:6px; border:1px solid var(--border-color); font-size:0.85rem;">
@@ -201,8 +179,8 @@
 
     <!-- HEADER -->
     <header>
-        <a href="#" class="logo-box" onclick="activateTabTransition(this, null)">
-            <img id="clientLogoImg" src="" onerror="handleImageFallback(this, 'logo')" class="logo-img" alt="Noor Agency Logo">
+        <a href="#" class="logo-box">
+            <img src="https://scontent.flhe4-2.fna.fbcdn.net/v/t39.30808-1/843280286_122119683123453828_3470200689526018000_n.jpg?stp=dst-jpg_tt6&cstp=mx831x821&ctp=s200x200&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_eui2=AeG3fyFrRJcDV3aqfCx6o_gzCGWGQX9ij5wIZYZBf2KPnDWdBAoacfLtVkQ5L4y4RAcZzJd8iY7Lg_k8MhyCKBib&_nc_ohc=1dB4CPAW_mgQ7kNvwG0RS19&_nc_oc=AdpJ0D60o9IS2HMFtNj5o6vEDI7umgv0lZ-N9e_gKldLcNNvEH3Ubdkq2qlrlzEDwJQ&_nc_zt=24&_nc_ht=scontent.flhe4-2.fna&_nc_gid=YOcA3aaTFVc9524fnzYARA&_nc_ss=7b2a8&oh=00_AQSC_BMRHleKmwk05ILxtqQDFQjEljW0vbEn1HnKE_4dfA&oe=6AFBE5AB" class="logo-img" alt="Noor Agency Logo">
             <div class="logo-text">
                 <h2>NOOR</h2>
                 <span>ADVERTISING AGENCY</span>
@@ -215,10 +193,10 @@
         </div>
 
         <ul class="nav-links">
-            <li><a href="#" class="active-nav" onclick="activateTabTransition(this, null)">Home</a></li>
-            <li><a href="#productsCatalogGrid" onclick="activateTabTransition(this, 'productsCatalogGrid')">Sign Boards</a></li>
-            <li><a href="#articlesSection" onclick="activateTabTransition(this, 'articlesSection')">Articles & Guides</a></li>
-            <li><a href="#feedbackSection" onclick="activateTabTransition(this, 'feedbackSection')">Client Feedbacks</a></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#productsCatalogGrid">Sign Boards</a></li>
+            <li><a href="#articlesSection">Articles & Guides</a></li>
+            <li><a href="#feedbackSection">Client Feedbacks</a></li>
             <li><a href="https://wa.me/923030623852" target="_blank">WhatsApp Direct</a></li>
         </ul>
 
@@ -232,12 +210,16 @@
             <h1 class="hero-title">3D LED Letter <span>Sign Boards</span> For Your Business</h1>
             <p class="hero-desc">Apne karobar ko dein aik nai aur professional pehchan! NOOR Advertising Agency pesh karta hai behtareen 3D LED Letter Sign Boards, Acrylic Letters, aur custom outdoor branding solutions.</p>
             <div class="hero-btns">
-                <a href="#productsCatalogGrid" class="btn-explore" onclick="activateTabTransition(null, 'productsCatalogGrid')">Explore Sign Boards &rarr;</a>
+                <a href="#productsCatalogGrid" class="btn-explore">Explore Sign Boards &rarr;</a>
                 <a href="https://wa.me/923030623852" target="_blank" class="btn-chat-wa"><i class="fa-brands fa-whatsapp" style="color:#25d366;"></i> Chat on WhatsApp</a>
             </div>
         </div>
         <div>
-            <div class="hero-image-card" id="heroImageSlider"></div>
+            <div class="hero-image-card" id="heroImageSlider">
+                <img src="https://scontent.flhe4-1.fna.fbcdn.net/v/t39.30808-6/784798172_122103840201453828_6906395798773396747_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1024&ctp=s960x960&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_eui2=AeGIBo0rvjEHW727WoEkq6TA2yuY5FNOJs_bK5jkU04mz_qSWa4X-afbXoh3mXqu_ypHE_jxdPiUlOPej_krnpng&_nc_ohc=wn9Qhj2EMZ8Q7kNvwGU4M3f&_nc_oc=AdpqzjrosqcdTQlLCOv3I5JsG0RWnVRZl8GjW28GxADHrgcs5abOXH1QTmOrGr93n6M&_nc_zt=23&_nc_ht=scontent.flhe4-1.fna&_nc_gid=nH50XqocqA0j3_RthBsdIQ&_nc_ss=7b2a8&oh=00_AQQw9xfYckb7MJTYHLcTu2QiK_0d8p2gf93I_90MqkZsOQ&oe=6AFBDC1C" class="slide-img active" alt="Signboard 1">
+                <img src="https://scontent.flhe4-2.fna.fbcdn.net/v/t39.30808-6/835450298_122117783043453828_6740141769735035799_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s206x206&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_eui2=AeHuQmR7DfFDXF80fEJjBdDpONdyvtsf9Bw413K-2x_0HAPPiZXc7yEgfo_bDnLMw7lK4wDTZdIaAHJqG5190ZS3&_nc_ohc=kLYKtH_OheEQ7kNvwGNKiT4&_nc_oc=AdoH9kL6Qu8vrWtawwqX0sgipMWBLhknyJ-EUeypv6miglFR4CQuyvBuBOEj_FWflGs&_nc_zt=23&_nc_ht=scontent.flhe4-2.fna&_nc_gid=YsMywPGWc_nsR4I26i1uyQ&_nc_ss=7b2a8&oh=00_AQRy_iLFw2FBbvh2Hiu7EdRkexcYCSVI993CHu2_tKKtIQ&oe=6AFBEF5E" class="slide-img" alt="Signboard 2">
+                <img src="https://scontent.flhe4-2.fna.fbcdn.net/v/t39.30808-6/825336686_122115797283453828_7746808965484645874_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s206x206&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=50ad20&_nc_eui2=AeHrKyM2qXGE1tlgFU7lY1O_KRPuSyHleH0pE-5LIeV4fXqZAr0o2beiMDeJdeBhvf6eZipdsn69B9RywM_3ePv0&_nc_ohc=oYKkavLJdbEQ7kNvwGRlr7e&_nc_oc=AdqPZxaB70WF7ti5deq_0J_H_DjB3sNUiSZz2S7FHVxDc47JBIMSOlDRaM1rMe-nrwA&_nc_zt=23&_nc_ht=scontent.flhe4-2.fna&_nc_gid=YsMywPGWc_nsR4I26i1uyQ&_nc_ss=7b2a8&oh=00_AQQ3j_RTPiTKqwIO3dMZw7Y8kf1HrM93RIexRyWRpjSz0w&oe=6AFBFC9F" class="slide-img" alt="Signboard 3">
+            </div>
         </div>
     </section>
 
@@ -246,7 +228,7 @@
         <!-- OFFICIAL BANK DETAILS DISPLAY -->
         <div class="bank-card">
             <h3 style="color: var(--primary-blue); margin-bottom: 8px; font-size: 1.1rem;"><i class="fa-solid fa-wallet" style="color:var(--accent-yellow);"></i> Payment Methods & Bank Accounts</h3>
-            <div id="bankDetailsDisplay" style="font-size: 0.9rem; color: var(--primary-blue);">Loading payment accounts...</div>
+            <div id="bankDetailsDisplay" style="font-size: 0.9rem; color: var(--primary-blue);"></div>
         </div>
 
         <!-- PROTECTED MASTER ADMIN PANEL -->
@@ -254,31 +236,6 @@
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
                 <h2 style="color: var(--primary-blue); font-size: 1.3rem;"><i class="fa-solid fa-user-shield"></i> Master Admin Control Panel</h2>
                 <button onclick="closeAdminPanel()" style="background:#ef4444; color:#fff; border:none; padding:6px 12px; border-radius:6px; cursor:pointer;">Logout</button>
-            </div>
-
-            <!-- CLIENT LOGO UPLOAD -->
-            <div class="admin-box">
-                <h3 style="margin-bottom: 10px; color: var(--primary-blue); font-size: 1.1rem;"><i class="fa-solid fa-circle-user"></i> Update Client Logo (Header Logo)</h3>
-                <form class="admin-form" id="logoUploadForm" onsubmit="handleLogoSubmit(event)">
-                    <label style="font-size: 0.85rem; font-weight: bold; color: var(--primary-blue); display: block; margin-bottom: 4px;">Choose Logo Picture from Gallery:</label>
-                    <input type="file" id="bLogoFile" accept="image/*" required>
-                    <button type="submit">Save Client Logo</button>
-                </form>
-            </div>
-
-            <!-- HERO SLIDESHOW PICTURES CRUD -->
-            <div class="admin-box">
-                <h3 id="formSlideHeading" style="margin-bottom: 10px; color: var(--primary-blue); font-size: 1.1rem;"><i class="fa-solid fa-images"></i> Add / Edit Display Slideshow Pictures</h3>
-                <form class="admin-form" id="slideUploadForm" onsubmit="handleSlideSubmit(event)">
-                    <input type="hidden" id="sDocId" value="">
-                    <input type="text" id="sCaption" placeholder="Slide Title / Label (e.g. 3D LED Shop Board)" required>
-                    <label style="font-size: 0.85rem; font-weight: bold; color: var(--primary-blue); display: block; margin-bottom: 4px;">Choose Picture(s) for Slideshow (Select 1 or Multiple):</label>
-                    <input type="file" id="sImageFiles" accept="image/*" multiple>
-                    <button type="submit" id="slideSaveBtn">Add Picture to Slides</button>
-                    <button type="button" id="slideCancelBtn" class="admin-btn-cancel" style="display:none;" onclick="resetSlideForm()">Cancel Edit</button>
-                </form>
-                <h4 style="margin-top: 12px; font-size: 0.85rem; color: var(--primary-blue);">Active Display Slides (Running One by One):</h4>
-                <div id="adminSlidesManageList" style="margin-top: 6px; display: flex; flex-direction: column; gap: 6px;"></div>
             </div>
 
             <!-- ANALYTICS -->
@@ -299,8 +256,7 @@
                     <input type="text" id="bBankName" placeholder="Bank / Wallet Name (e.g. Easypaisa)" required>
                     <input type="text" id="bAccTitle" placeholder="Account Name (e.g. IMTIAZ ASHRAF)" required>
                     <input type="text" id="bAccNum" placeholder="Account / Phone Number (e.g. 03030623852)" required>
-                    <button type="submit" id="bankSaveBtn">Save Bank Account</button>
-                    <button type="button" id="bankCancelBtn" class="admin-btn-cancel" style="display:none;" onclick="resetBankForm()">Cancel Edit</button>
+                    <button type="submit">Save Bank Account</button>
                 </form>
                 <h4 style="margin-top: 12px; font-size: 0.85rem; color: var(--primary-blue);">Saved Bank Accounts:</h4>
                 <div id="adminBankManageList" style="margin-top: 6px; display: flex; flex-direction: column; gap: 6px;"></div>
@@ -315,12 +271,11 @@
                     <input type="text" id="pTitle" placeholder="Product Title (e.g. 3D LED Sign Board)" required>
                     <input type="text" id="pCost" placeholder="Price (e.g. Rs. 8,500)" required>
                     <label style="font-size: 0.85rem; font-weight: bold; color: var(--primary-blue); display: block; margin-bottom: 4px;">Choose Product Image:</label>
-                    <input type="file" id="pImageFile" accept="image/*">
+                    <input type="file" id="pImageFile" accept="image/*" style="width: 100%; padding: 8px; margin-bottom: 12px; background: #fff; border: 1px solid var(--border-color); border-radius: 8px; font-size: 0.85rem;">
                     <input type="number" id="pInStock" placeholder="In Stock Quantity" required>
                     <input type="number" id="pSold" placeholder="Sold Quantity" required>
                     <textarea id="pDescription" rows="2" placeholder="Description..." required></textarea>
                     <button type="submit" id="productSaveBtn">Save Product</button>
-                    <button type="button" id="productCancelBtn" class="admin-btn-cancel" style="display:none;" onclick="resetProductForm()">Cancel Edit</button>
                 </form>
                 <h4 style="margin-top: 12px; font-size: 0.85rem; color: var(--primary-blue);">Manage Saved Products:</h4>
                 <div id="adminProductsManageList" style="margin-top: 6px; display: flex; flex-direction: column; gap: 6px;"></div>
@@ -328,27 +283,24 @@
 
             <!-- ARTICLES CRUD FORM -->
             <div class="admin-box">
-                <h3 id="formArticleHeading" style="margin-bottom: 10px; color: var(--primary-blue); font-size: 1.1rem;"><i class="fa-solid fa-newspaper"></i> Add / Edit Articles & Guides</h3>
+                <h3 style="margin-bottom: 10px; color: var(--primary-blue); font-size: 1.1rem;"><i class="fa-solid fa-newspaper"></i> Add / Edit Articles & Guides</h3>
                 <form class="admin-form" id="articleForm" onsubmit="handleArticleSubmit(event)">
                     <input type="hidden" id="aDocId" value="">
                     <input type="text" id="aTitle" placeholder="Article Title" required>
                     <textarea id="aContent" rows="4" placeholder="Article Content..." required></textarea>
-                    <button type="submit" id="articleSaveBtn">Publish Article</button>
-                    <button type="button" id="articleCancelBtn" class="admin-btn-cancel" style="display:none;" onclick="resetArticleForm()">Cancel Edit</button>
+                    <button type="submit">Publish Article</button>
                 </form>
                 <h4 style="margin-top: 12px; font-size: 0.85rem; color: var(--primary-blue);">Published Articles:</h4>
                 <div id="adminArticleManageList" style="margin-top: 6px; display: flex; flex-direction: column; gap: 6px;"></div>
             </div>
 
-            <!-- FEEDBACK CRUD FORM -->
+            <!-- FEEDBACK FORM -->
             <div class="admin-box">
-                <h3 id="formFeedbackHeading" style="margin-bottom: 10px; color: var(--primary-blue); font-size: 1.1rem;"><i class="fa-solid fa-comments"></i> Add / Edit Customer Feedbacks</h3>
+                <h3 style="margin-bottom: 10px; color: var(--primary-blue); font-size: 1.1rem;"><i class="fa-solid fa-comments"></i> Manage Customer Feedbacks</h3>
                 <form class="admin-form" id="feedbackForm" onsubmit="handleFeedbackSubmit(event)">
-                    <input type="hidden" id="fDocId" value="">
                     <input type="text" id="fUserName" placeholder="Client Name & City" required>
                     <textarea id="fCommentText" rows="2" placeholder="Feedback Comment..." required></textarea>
-                    <button type="submit" id="feedbackSaveBtn">Save Feedback</button>
-                    <button type="button" id="feedbackCancelBtn" class="admin-btn-cancel" style="display:none;" onclick="resetFeedbackForm()">Cancel Edit</button>
+                    <button type="submit">Save Feedback</button>
                 </form>
                 <h4 style="margin-top: 12px; font-size: 0.85rem; color: var(--primary-blue);">Saved Feedbacks:</h4>
                 <div id="adminFeedbackManageList" style="margin-top: 6px; display: flex; flex-direction: column; gap: 6px;"></div>
@@ -379,47 +331,6 @@
     </footer>
 
     <script>
-        // RELIABLE SVG FALLBACK
-        function makeSvgDataUrl(label, sublabel, bg1, bg2, accent) {
-            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
-                <defs>
-                    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-                        <stop offset="0%" stop-color="${bg1}"/>
-                        <stop offset="100%" stop-color="${bg2}"/>
-                    </linearGradient>
-                </defs>
-                <rect width="800" height="450" fill="url(#g)"/>
-                <rect x="40" y="40" width="720" height="370" rx="20" fill="none" stroke="${accent}" stroke-width="4" opacity="0.8"/>
-                <text x="400" y="205" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">${label}</text>
-                <text x="400" y="260" text-anchor="middle" fill="${accent}" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">${sublabel}</text>
-            </svg>`;
-            return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
-        }
-
-        function handleImageFallback(imgEl, slot) {
-            if (imgEl.dataset.fallbackApplied === "1") return;
-            imgEl.dataset.fallbackApplied = "1";
-            if (slot === "logo") {
-                imgEl.src = makeSvgDataUrl("NOOR", "AGENCY", "#0284c7", "#0369a1", "#facc15");
-            } else if (slot === "slide1") {
-                imgEl.src = makeSvgDataUrl("3D LED SIGN BOARDS", "NOOR ADVERTISING AGENCY", "#0f172a", "#1e3a8a", "#d4af37");
-            } else if (slot === "slide2") {
-                imgEl.src = makeSvgDataUrl("ACRYLIC & NEON SIGNS", "CUSTOM BRANDING SOLUTIONS", "#111827", "#0284c7", "#facc15");
-            } else if (slot === "slide3") {
-                imgEl.src = makeSvgDataUrl("OUTDOOR & SHOP BOARDS", "HIGH BRIGHTNESS LED DISPLAYS", "#0f172a", "#0369a1", "#d4af37");
-            } else {
-                imgEl.src = makeSvgDataUrl("NOOR SIGN BOARD", "PREMIUM QUALITY", "#0f172a", "#0284c7", "#d4af37");
-            }
-        }
-
-        // Set initial default logo & placeholder slides until Firebase loads
-        document.getElementById("clientLogoImg").src = makeSvgDataUrl("NOOR", "AGENCY", "#0284c7", "#0369a1", "#facc15");
-        document.getElementById("heroImageSlider").innerHTML = `
-            <img src="${makeSvgDataUrl('3D LED SIGN BOARDS', 'NOOR ADVERTISING AGENCY', '#0f172a', '#1e3a8a', '#d4af37')}" class="slide-img active" alt="Slide 1">
-            <img src="${makeSvgDataUrl('ACRYLIC & NEON SIGNS', 'CUSTOM BRANDING SOLUTIONS', '#111827', '#0284c7', '#facc15')}" class="slide-img" alt="Slide 2">
-            <img src="${makeSvgDataUrl('OUTDOOR & SHOP BOARDS', 'HIGH BRIGHTNESS LED DISPLAYS', '#0f172a', '#0369a1', '#d4af37')}" class="slide-img" alt="Slide 3">
-        `;
-
         // MOUSE CLICK ANIMATION EFFECT
         document.addEventListener('click', function(e) {
             const circle = document.createElement('div');
@@ -430,30 +341,16 @@
             setTimeout(() => { circle.remove(); }, 500);
         });
 
-        // CUSTOM TAB / SECTION TRANSITION EFFECT
-        function activateTabTransition(linkEl, targetId) {
-            document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active-nav'));
-            if (linkEl) linkEl.classList.add('active-nav');
-            if (targetId) {
-                const target = document.getElementById(targetId);
-                if (target) {
-                    target.classList.remove('tab-transition-enter');
-                    void target.offsetWidth;
-                    target.classList.add('tab-transition-enter');
-                }
-            }
-        }
-
-        // HERO IMAGE SLIDESHOW LOOP (ONE BY ONE)
-        window.currentSlideIndex = 0;
+        // HERO IMAGE SLIDESHOW LOGIC
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide-img');
         setInterval(() => {
-            const slides = document.querySelectorAll('#heroImageSlider .slide-img');
-            if (slides.length > 1) {
-                slides[window.currentSlideIndex % slides.length].classList.remove('active');
-                window.currentSlideIndex = (window.currentSlideIndex + 1) % slides.length;
-                slides[window.currentSlideIndex].classList.add('active');
+            if(slides.length > 0) {
+                slides[currentSlide].classList.remove('active');
+                currentSlide = (currentSlide + 1) % slides.length;
+                slides[currentSlide].classList.add('active');
             }
-        }, 3000);
+        }, 3500);
 
         const PROTECTED_PIN = "7866";
         let isUserAdmin = false;
@@ -485,40 +382,12 @@
             window.open(`https://wa.me/923030623852?text=${msg}`, '_blank');
             closeCheckoutModal();
         }
-
-        // Compress image to clean JPEG base64 so Firestore saves fast without hitting 1MB doc limit
-        function compressImageToBase64(file, maxWidth = 1000, quality = 0.82) {
-            return new Promise((resolve, reject) => {
-                const reader = new FileReader();
-                reader.onload = (ev) => {
-                    const img = new Image();
-                    img.onload = () => {
-                        const canvas = document.createElement('canvas');
-                        let w = img.width;
-                        let h = img.height;
-                        if (w > maxWidth) {
-                            h = Math.round((h * maxWidth) / w);
-                            w = maxWidth;
-                        }
-                        canvas.width = w;
-                        canvas.height = h;
-                        const ctx = canvas.getContext('2d');
-                        ctx.drawImage(img, 0, 0, w, h);
-                        resolve(canvas.toDataURL('image/jpeg', quality));
-                    };
-                    img.onerror = reject;
-                    img.src = ev.target.result;
-                };
-                reader.onerror = reject;
-                reader.readAsDataURL(file);
-            });
-        }
     </script>
 
     <!-- FIREBASE REAL-TIME DATABASE SDK -->
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
-        import { getFirestore, collection, onSnapshot, addDoc, doc, setDoc, updateDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
+        import { getFirestore, collection, onSnapshot, addDoc, doc, updateDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
 
         const firebaseConfig = {
             apiKey: "AIzaSyAfcFxxs9VQ7ucyTefElNu5CYtIBE9riJQ",
@@ -536,26 +405,21 @@
         const bankCol = collection(db, "noor_agency_banks");
         const feedbackCol = collection(db, "noor_agency_feedbacks");
         const articleCol = collection(db, "noor_agency_articles");
-        const slidesCol = collection(db, "noor_agency_slides");
-        const brandingDocRef = doc(db, "noor_agency_settings", "branding");
         const searchLogsCol = collection(db, "noor_agency_search_logs");
 
         let bankList = [];
         let productsList = [];
         let feedbackList = [];
         let articleList = [];
-        let slidesList = [];
         let searchCount = parseInt(localStorage.getItem('noor_search_count') || "0");
 
         window.triggerAdminModal = function() {
-            const userPin = prompt("Enter Admin Security PIN:");
+            let userPin = prompt("Enter Admin Security PIN:");
             if (userPin === PROTECTED_PIN) {
                 isUserAdmin = true;
                 document.getElementById('adminPanel').style.display = 'block';
-                document.getElementById('adminPanel').classList.add('tab-transition-enter');
                 document.getElementById('statVisitorsDisplay').innerText = "1";
                 document.getElementById('statSearchesDisplay').innerText = searchCount;
-                renderSlides();
                 renderBanks();
                 renderProducts();
                 renderArticles();
@@ -569,11 +433,10 @@
         window.closeAdminPanel = function() {
             isUserAdmin = false;
             document.getElementById('adminPanel').style.display = 'none';
-            renderSlides();
-            renderBanks();
             renderProducts();
             renderArticles();
             renderFeedbacks();
+            renderBanks();
         };
 
         window.trackSearchInput = function(e) {
@@ -582,132 +445,20 @@
 
         window.runSearch = async function() {
             const query = document.getElementById('searchInput').value.trim();
-            if (!query) {
-                renderProductsGrid(productsList);
-                return;
-            }
+            if (!query) return;
             searchCount++;
             localStorage.setItem('noor_search_count', searchCount.toString());
             document.getElementById('statSearchesDisplay').innerText = searchCount;
 
             try {
                 await addDoc(searchLogsCol, { query: query, time: new Date().toLocaleTimeString() });
-            } catch (e) {}
+            } catch(e){}
 
-            const filtered = productsList.filter(p =>
-                (p.title || "").toLowerCase().includes(query.toLowerCase()) ||
-                (p.description || "").toLowerCase().includes(query.toLowerCase())
-            );
+            const filtered = productsList.filter(p => p.title.toLowerCase().includes(query.toLowerCase()));
             renderProductsGrid(filtered);
         };
 
-        // CLIENT LOGO REAL-TIME SYNC & UPLOAD
-        onSnapshot(brandingDocRef, (snap) => {
-            if (snap.exists() && snap.data().logoUrl) {
-                const logoEl = document.getElementById("clientLogoImg");
-                logoEl.dataset.fallbackApplied = "";
-                logoEl.src = snap.data().logoUrl;
-            }
-        });
-
-        window.handleLogoSubmit = async function(e) {
-            e.preventDefault();
-            const file = document.getElementById('bLogoFile').files[0];
-            if (!file) return;
-            const logoUrl = await compressImageToBase64(file, 400, 0.85);
-            await setDoc(brandingDocRef, { logoUrl }, { merge: true });
-            document.getElementById('logoUploadForm').reset();
-            alert("Client Logo Updated!");
-        };
-
-        // HERO DISPLAY SLIDESHOW REAL-TIME SYNC & CRUD
-        onSnapshot(slidesCol, (snap) => {
-            slidesList = [];
-            snap.forEach(d => slidesList.push({ id: d.id, ...d.data() }));
-            renderSlides();
-        });
-
-        function renderSlides() {
-            const slider = document.getElementById("heroImageSlider");
-            const manageList = document.getElementById("adminSlidesManageList");
-
-            if (slidesList.length > 0) {
-                window.currentSlideIndex = 0;
-                slider.innerHTML = slidesList.map((s, idx) =>
-                    `<img src="${s.image}" onerror="handleImageFallback(this, 'slide1')" class="slide-img ${idx === 0 ? 'active' : ''}" alt="${s.caption || 'Slide'}">`
-                ).join("");
-            }
-
-            if (isUserAdmin && manageList) {
-                manageList.innerHTML = slidesList.length ? slidesList.map(s => `
-                    <div class="admin-manage-row">
-                        <div style="display:flex; align-items:center; gap:10px;">
-                            <img src="${s.image}" class="admin-thumb" alt="slide">
-                            <span><strong>${s.caption || 'Display Slide'}</strong></span>
-                        </div>
-                        <div class="admin-actions">
-                            <button class="btn-edit-sm" onclick="editSlide('${s.id}')">Edit</button>
-                            <button class="btn-del-sm" onclick="deleteSlide('${s.id}')">Delete</button>
-                        </div>
-                    </div>
-                `).join("") : `<p style="font-size:0.8rem; color:var(--text-muted);">No custom slides uploaded yet. Choose pictures above to start.</p>`;
-            }
-        }
-
-        window.handleSlideSubmit = async function(e) {
-            e.preventDefault();
-            const docId = document.getElementById('sDocId').value;
-            const caption = document.getElementById('sCaption').value.trim();
-            const files = document.getElementById('sImageFiles').files;
-
-            if (docId) {
-                const updatePayload = { caption };
-                if (files && files[0]) {
-                    updatePayload.image = await compressImageToBase64(files[0], 1100, 0.85);
-                }
-                await updateDoc(doc(db, "noor_agency_slides", docId), updatePayload);
-                resetSlideForm();
-                alert("Slide Updated!");
-            } else {
-                if (!files || !files.length) {
-                    alert("Please choose at least one picture!");
-                    return;
-                }
-                for (let i = 0; i < files.length; i++) {
-                    const imgBase64 = await compressImageToBase64(files[i], 1100, 0.85);
-                    await addDoc(slidesCol, {
-                        caption: files.length > 1 ? `${caption} (${i + 1})` : caption,
-                        image: imgBase64
-                    });
-                }
-                resetSlideForm();
-                alert("Slideshow Picture(s) Added!");
-            }
-        };
-
-        window.editSlide = function(id) {
-            const s = slidesList.find(item => item.id === id);
-            if (!s) return;
-            document.getElementById('sDocId').value = s.id;
-            document.getElementById('sCaption').value = s.caption || "";
-            document.getElementById('slideSaveBtn').innerText = "Update Slide";
-            document.getElementById('slideCancelBtn').style.display = "inline-block";
-        };
-
-        window.resetSlideForm = function() {
-            document.getElementById('slideUploadForm').reset();
-            document.getElementById('sDocId').value = "";
-            document.getElementById('slideSaveBtn').innerText = "Add Picture to Slides";
-            document.getElementById('slideCancelBtn').style.display = "none";
-        };
-
-        window.deleteSlide = async function(id) {
-            if (confirm("Delete this slide picture?")) {
-                await deleteDoc(doc(db, "noor_agency_slides", id));
-            }
-        };
-
-        // BANKS REAL-TIME SYNC & CRUD
+        // REAL-TIME BANKS SYNC
         onSnapshot(bankCol, (snap) => {
             bankList = [];
             snap.forEach(d => bankList.push({ id: d.id, ...d.data() }));
@@ -716,68 +467,60 @@
 
         function renderBanks() {
             const displayBox = document.getElementById('bankDetailsDisplay');
-            const modalBankBox = document.getElementById('modalBankDetails');
-            const manageList = document.getElementById('adminBankManageList');
+            const modalBox = document.getElementById('modalBankDetails');
+            displayBox.innerHTML = '';
+            modalBox.innerHTML = '<p style="color: var(--accent-gold); font-weight: bold;"><i class="fa-solid fa-mobile-screen"></i> Official Payment Details (Easypaisa):</p><p><strong>Account Name:</strong> IMTIAZ ASHRAF</p><p><strong>Easypaisa #:</strong> 03030623852</p>';
 
-            if (!bankList.length) {
-                displayBox.innerHTML = `<div class="bank-item"><strong>Easypaisa:</strong> 03030623852 — <em>IMTIAZ ASHRAF</em></div>`;
-                if (modalBankBox) modalBankBox.innerHTML = "Easypaisa: 03030623852 (IMTIAZ ASHRAF)";
+            if (bankList.length > 0) {
+                bankList.forEach(b => {
+                    displayBox.innerHTML += `<p><strong>${b.name}:</strong> ${b.number} | <strong>Account Title:</strong> ${b.title}</p>`;
+                });
             } else {
-                displayBox.innerHTML = bankList.map(b =>
-                    `<div class="bank-item"><strong>${b.bankName}:</strong> ${b.accNum} — <em>${b.accTitle}</em></div>`
-                ).join("");
-                if (modalBankBox) {
-                    modalBankBox.innerHTML = bankList.map(b =>
-                        `<div><strong>${b.bankName}:</strong> ${b.accNum} (${b.accTitle})</div>`
-                    ).join("");
-                }
+                displayBox.innerHTML = `<p><strong>Easypaisa #:</strong> 03030623852 | <strong>Account Name:</strong> IMTIAZ ASHRAF</p>`;
             }
 
-            if (isUserAdmin && manageList) {
-                manageList.innerHTML = bankList.map(b => `
-                    <div class="admin-manage-row">
-                        <span><strong>${b.bankName}</strong> (${b.accNum} - ${b.accTitle})</span>
-                        <div class="admin-actions">
-                            <button class="btn-edit-sm" onclick="editBank('${b.id}')">Edit</button>
-                            <button class="btn-del-sm" onclick="deleteBank('${b.id}')">Delete</button>
+            const adminBox = document.getElementById('adminBankManageList');
+            if (adminBox) {
+                adminBox.innerHTML = '';
+                bankList.forEach(b => {
+                    adminBox.innerHTML += `
+                        <div style="background:#fff; padding:6px 10px; border-radius:6px; border:1px solid var(--border-color); display:flex; justify-content:space-between; align-items:center; font-size:0.85rem;">
+                            <span><b>${b.name}</b> - ${b.number} (${b.title})</span>
+                            <div>
+                                <button onclick="editBank('${b.id}', '${b.name}', '${b.title}', '${b.number}')" style="background:var(--primary-blue); color:#fff; border:none; padding:3px 8px; border-radius:4px; cursor:pointer; font-size:0.75rem;">Edit</button>
+                                <button onclick="deleteBank('${b.id}')" style="background:#ef4444; color:#fff; border:none; padding:3px 8px; border-radius:4px; cursor:pointer; font-size:0.75rem;">Delete</button>
+                            </div>
                         </div>
-                    </div>
-                `).join("");
+                    `;
+                });
             }
         }
 
         window.handleBankSubmit = async function(e) {
             e.preventDefault();
-            const docId = document.getElementById('bDocId').value;
-            const payload = {
-                bankName: document.getElementById('bBankName').value.trim(),
-                accTitle: document.getElementById('bAccTitle').value.trim(),
-                accNum: document.getElementById('bAccNum').value.trim()
-            };
-            if (docId) {
-                await updateDoc(doc(db, "noor_agency_banks", docId), payload);
-            } else {
-                await addDoc(bankCol, payload);
-            }
-            resetBankForm();
+            const id = document.getElementById('bDocId').value;
+            const name = document.getElementById('bBankName').value;
+            const title = document.getElementById('bAccTitle').value;
+            const number = document.getElementById('bAccNum').value;
+
+            try {
+                if (id) {
+                    await updateDoc(doc(db, "noor_agency_banks", id), { name, title, number });
+                    alert("Bank updated successfully!");
+                } else {
+                    await addDoc(bankCol, { name, title, number });
+                    alert("Bank added successfully!");
+                }
+                document.getElementById('bankForm').reset();
+                document.getElementById('bDocId').value = '';
+            } catch(err) { alert("Error saving bank."); }
         };
 
-        window.editBank = function(id) {
-            const b = bankList.find(item => item.id === id);
-            if (!b) return;
-            document.getElementById('bDocId').value = b.id;
-            document.getElementById('bBankName').value = b.bankName;
-            document.getElementById('bAccTitle').value = b.accTitle;
-            document.getElementById('bAccNum').value = b.accNum;
-            document.getElementById('bankSaveBtn').innerText = "Update Bank Account";
-            document.getElementById('bankCancelBtn').style.display = "inline-block";
-        };
-
-        window.resetBankForm = function() {
-            document.getElementById('bankForm').reset();
-            document.getElementById('bDocId').value = "";
-            document.getElementById('bankSaveBtn').innerText = "Save Bank Account";
-            document.getElementById('bankCancelBtn').style.display = "none";
+        window.editBank = function(id, name, title, number) {
+            document.getElementById('bDocId').value = id;
+            document.getElementById('bBankName').value = name;
+            document.getElementById('bAccTitle').value = title;
+            document.getElementById('bAccNum').value = number;
         };
 
         window.deleteBank = async function(id) {
@@ -786,7 +529,7 @@
             }
         };
 
-        // PRODUCTS REAL-TIME SYNC & CRUD
+        // PRODUCTS REAL-TIME SYNC
         onSnapshot(productsCol, (snap) => {
             productsList = [];
             snap.forEach(d => productsList.push({ id: d.id, ...d.data() }));
@@ -795,102 +538,97 @@
 
         function renderProducts() {
             renderProductsGrid(productsList);
-            const manageList = document.getElementById('adminProductsManageList');
-            if (isUserAdmin && manageList) {
-                manageList.innerHTML = productsList.map(p => `
-                    <div class="admin-manage-row">
-                        <div style="display:flex; align-items:center; gap:10px;">
-                            <img src="${p.image || ''}" onerror="handleImageFallback(this, 'product')" class="admin-thumb" alt="product">
-                            <span><strong>${p.title}</strong> — ${p.cost} (Stock: ${p.inStock})</span>
+            const adminBox = document.getElementById('adminProductsManageList');
+            if (adminBox) {
+                adminBox.innerHTML = '';
+                productsList.forEach(p => {
+                    adminBox.innerHTML += `
+                        <div style="background:#fff; padding:6px 10px; border-radius:6px; border:1px solid var(--border-color); display:flex; justify-content:space-between; align-items:center; font-size:0.85rem;">
+                            <span><b>${p.title}</b> - ${p.cost}</span>
+                            <div>
+                                <button onclick="editProduct('${p.id}')" style="background:var(--primary-blue); color:#fff; border:none; padding:3px 8px; border-radius:4px; cursor:pointer; font-size:0.75rem;">Edit</button>
+                                <button onclick="deleteProduct('${p.id}')" style="background:#ef4444; color:#fff; border:none; padding:3px 8px; border-radius:4px; cursor:pointer; font-size:0.75rem;">Delete</button>
+                            </div>
                         </div>
-                        <div class="admin-actions">
-                            <button class="btn-edit-sm" onclick="editProduct('${p.id}')">Edit</button>
-                            <button class="btn-del-sm" onclick="deleteProduct('${p.id}')">Delete</button>
-                        </div>
-                    </div>
-                `).join("");
+                    `;
+                });
             }
         }
 
-        function renderProductsGrid(items) {
+        function renderProductsGrid(list) {
             const grid = document.getElementById('productsCatalogGrid');
-            if (!items.length) {
-                grid.innerHTML = `<p style="color:var(--text-muted);">No sign boards found.</p>`;
+            grid.innerHTML = '';
+            if (list.length === 0) {
+                grid.innerHTML = '<p style="grid-column: 1/-1; text-align:center; color:var(--text-muted);">No products found.</p>';
                 return;
             }
-            grid.innerHTML = items.map(p => {
-                const inStock = Number(p.inStock || 0);
-                const sold = Number(p.sold || 0);
-                const stockBadge = inStock > 0
-                    ? `<span class="stock-badge stock-in">In Stock: ${inStock}</span>`
-                    : `<span class="stock-badge stock-sold">Sold Out</span>`;
-                return `
-                    <div class="product-card tab-transition-enter">
-                        <img src="${p.image || ''}" onerror="handleImageFallback(this, 'product')" class="product-img" alt="${p.title}">
+            list.forEach(p => {
+                let badgeClass = p.inStock > 0 ? 'stock-in' : 'stock-sold';
+                let badgeText = p.inStock > 0 ? `In Stock (${p.inStock})` : 'Sold Out';
+                grid.innerHTML += `
+                    <div class="product-card">
+                        <img src="${p.image}" class="product-img" alt="${p.title}">
                         <div class="product-details">
-                            <div>
-                                ${stockBadge}
-                                <span class="stock-badge stock-in">Sold: ${sold}</span>
-                            </div>
-                            <h3 class="product-title">${p.title}</h3>
+                            <span class="stock-badge ${badgeClass}">${badgeText}</span>
+                            <h4 class="product-title">${p.title}</h4>
                             <div class="product-price">${p.cost}</div>
-                            <p class="product-desc">${p.description || ""}</p>
-                            <button class="buy-btn" onclick="openCheckoutModal('${(p.title || '').replace(/'/g, "\\'")}', '${(p.cost || '').replace(/'/g, "\\'")}')">
-                                <i class="fa-brands fa-whatsapp"></i> Order Now
+                            <p class="product-desc">${p.description}</p>
+                            <button class="buy-btn" onclick="openCheckoutModal('${p.title}', '${p.cost}')">
+                                <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
                             </button>
                         </div>
                     </div>
                 `;
-            }).join("");
+            });
         }
 
         window.handleProductSubmit = async function(e) {
             e.preventDefault();
-            const docId = document.getElementById('pDocId').value;
+            const id = document.getElementById('pDocId').value;
+            const title = document.getElementById('pTitle').value;
+            const cost = document.getElementById('pCost').value;
+            const inStock = parseInt(document.getElementById('pInStock').value);
+            const sold = parseInt(document.getElementById('pSold').value);
+            const description = document.getElementById('pDescription').value;
             const fileInput = document.getElementById('pImageFile');
-            let imageUrl = document.getElementById('pExistingImg').value;
+            let image = document.getElementById('pExistingImg').value;
 
-            if (fileInput.files && fileInput.files[0]) {
-                imageUrl = await compressImageToBase64(fileInput.files[0], 900, 0.82);
-            }
-
-            const payload = {
-                title: document.getElementById('pTitle').value.trim(),
-                cost: document.getElementById('pCost').value.trim(),
-                image: imageUrl,
-                inStock: Number(document.getElementById('pInStock').value || 0),
-                sold: Number(document.getElementById('pSold').value || 0),
-                description: document.getElementById('pDescription').value.trim()
+            const saveData = async (imgUrl) => {
+                try {
+                    if (id) {
+                        await updateDoc(doc(db, "noor_agency_products", id), { title, cost, inStock, sold, description, image: imgUrl });
+                        alert("Product updated successfully!");
+                    } else {
+                        await addDoc(productsCol, { title, cost, inStock, sold, description, image: imgUrl });
+                        alert("Product added successfully!");
+                    }
+                    document.getElementById('productForm').reset();
+                    document.getElementById('pDocId').value = '';
+                } catch(err) { alert("Error saving product."); }
             };
 
-            if (docId) {
-                await updateDoc(doc(db, "noor_agency_products", docId), payload);
+            if (fileInput.files && fileInput.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(uploadEvent) {
+                    saveData(uploadEvent.target.result);
+                };
+                reader.readAsDataURL(fileInput.files[0]);
             } else {
-                await addDoc(productsCol, payload);
+                saveData(image || "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400");
             }
-            resetProductForm();
         };
 
         window.editProduct = function(id) {
-            const p = productsList.find(item => item.id === id);
+            const p = productsList.find(x => x.id === id);
             if (!p) return;
             document.getElementById('pDocId').value = p.id;
-            document.getElementById('pExistingImg').value = p.image || "";
-            document.getElementById('pTitle').value = p.title || "";
-            document.getElementById('pCost').value = p.cost || "";
-            document.getElementById('pInStock').value = p.inStock ?? 0;
-            document.getElementById('pSold').value = p.sold ?? 0;
-            document.getElementById('pDescription').value = p.description || "";
-            document.getElementById('productSaveBtn').innerText = "Update Product";
-            document.getElementById('productCancelBtn').style.display = "inline-block";
-        };
-
-        window.resetProductForm = function() {
-            document.getElementById('productForm').reset();
-            document.getElementById('pDocId').value = "";
-            document.getElementById('pExistingImg').value = "";
-            document.getElementById('productSaveBtn').innerText = "Save Product";
-            document.getElementById('productCancelBtn').style.display = "none";
+            document.getElementById('pTitle').value = p.title;
+            document.getElementById('pCost').value = p.cost;
+            document.getElementById('pInStock').value = p.inStock;
+            document.getElementById('pSold').value = p.sold;
+            document.getElementById('pDescription').value = p.description;
+            document.getElementById('pExistingImg').value = p.image;
+            window.scrollTo({ top: document.getElementById('productForm').offsetTop, behavior: 'smooth' });
         };
 
         window.deleteProduct = async function(id) {
@@ -899,7 +637,7 @@
             }
         };
 
-        // ARTICLES REAL-TIME SYNC & CRUD
+        // ARTICLES REAL-TIME SYNC
         onSnapshot(articleCol, (snap) => {
             articleList = [];
             snap.forEach(d => articleList.push({ id: d.id, ...d.data() }));
@@ -908,67 +646,65 @@
 
         function renderArticles() {
             const grid = document.getElementById('articlesCatalogGrid');
-            const manageList = document.getElementById('adminArticleManageList');
-
-            grid.innerHTML = articleList.length ? articleList.map(a => `
-                <div class="article-card tab-transition-enter">
-                    <h3>${a.title}</h3>
-                    <p>${a.content}</p>
-                </div>
-            `).join("") : `<p style="color:var(--text-muted);">Guides and articles will appear here.</p>`;
-
-            if (isUserAdmin && manageList) {
-                manageList.innerHTML = articleList.map(a => `
-                    <div class="admin-manage-row">
-                        <span><strong>${a.title}</strong></span>
-                        <div class="admin-actions">
-                            <button class="btn-edit-sm" onclick="editArticle('${a.id}')">Edit</button>
-                            <button class="btn-del-sm" onclick="deleteArticle('${a.id}')">Delete</button>
-                        </div>
+            grid.innerHTML = '';
+            articleList.forEach(a => {
+                grid.innerHTML += `
+                    <div class="article-card">
+                        <h3>${a.title}</h3>
+                        <p>${a.content}</p>
                     </div>
-                `).join("");
+                `;
+            });
+
+            const adminBox = document.getElementById('adminArticleManageList');
+            if (adminBox) {
+                adminBox.innerHTML = '';
+                articleList.forEach(a => {
+                    adminBox.innerHTML += `
+                        <div style="background:#fff; padding:6px 10px; border-radius:6px; border:1px solid var(--border-color); display:flex; justify-content:space-between; align-items:center; font-size:0.85rem;">
+                            <span><b>${a.title}</b></span>
+                            <div>
+                                <button onclick="editArticle('${a.id}', '${a.title.replace(/'/g, "\\'")}', '${a.content.replace(/'/g, "\\'")}')" style="background:var(--primary-blue); color:#fff; border:none; padding:3px 8px; border-radius:4px; cursor:pointer; font-size:0.75rem;">Edit</button>
+                                <button onclick="deleteArticle('${a.id}')" style="background:#ef4444; color:#fff; border:none; padding:3px 8px; border-radius:4px; cursor:pointer; font-size:0.75rem;">Delete</button>
+                            </div>
+                        </div>
+                    `;
+                });
             }
         }
 
         window.handleArticleSubmit = async function(e) {
             e.preventDefault();
-            const docId = document.getElementById('aDocId').value;
-            const payload = {
-                title: document.getElementById('aTitle').value.trim(),
-                content: document.getElementById('aContent').value.trim()
-            };
-            if (docId) {
-                await updateDoc(doc(db, "noor_agency_articles", docId), payload);
-            } else {
-                await addDoc(articleCol, payload);
-            }
-            resetArticleForm();
+            const id = document.getElementById('aDocId').value;
+            const title = document.getElementById('aTitle').value;
+            const content = document.getElementById('aContent').value;
+
+            try {
+                if (id) {
+                    await updateDoc(doc(db, "noor_agency_articles", id), { title, content });
+                    alert("Article updated!");
+                } else {
+                    await addDoc(articleCol, { title, content });
+                    alert("Article published!");
+                }
+                document.getElementById('articleForm').reset();
+                document.getElementById('aDocId').value = '';
+            } catch(e){ alert("Error saving article"); }
         };
 
-        window.editArticle = function(id) {
-            const a = articleList.find(item => item.id === id);
-            if (!a) return;
-            document.getElementById('aDocId').value = a.id;
-            document.getElementById('aTitle').value = a.title;
-            document.getElementById('aContent').value = a.content;
-            document.getElementById('articleSaveBtn').innerText = "Update Article";
-            document.getElementById('articleCancelBtn').style.display = "inline-block";
-        };
-
-        window.resetArticleForm = function() {
-            document.getElementById('articleForm').reset();
-            document.getElementById('aDocId').value = "";
-            document.getElementById('articleSaveBtn').innerText = "Publish Article";
-            document.getElementById('articleCancelBtn').style.display = "none";
+        window.editArticle = function(id, title, content) {
+            document.getElementById('aDocId').value = id;
+            document.getElementById('aTitle').value = title;
+            document.getElementById('aContent').value = content;
         };
 
         window.deleteArticle = async function(id) {
-            if (confirm("Delete this article?")) {
+            if (confirm("Delete article?")) {
                 await deleteDoc(doc(db, "noor_agency_articles", id));
             }
         };
 
-        // FEEDBACKS REAL-TIME SYNC & CRUD (WITH EDIT OPTION)
+        // FEEDBACKS REAL-TIME SYNC
         onSnapshot(feedbackCol, (snap) => {
             feedbackList = [];
             snap.forEach(d => feedbackList.push({ id: d.id, ...d.data() }));
@@ -977,63 +713,44 @@
 
         function renderFeedbacks() {
             const grid = document.getElementById('feedbacksCatalogGrid');
-            const manageList = document.getElementById('adminFeedbackManageList');
-
-            grid.innerHTML = feedbackList.length ? feedbackList.map(f => `
-                <div class="feedback-card tab-transition-enter">
-                    <div class="feedback-user">${f.userName}</div>
-                    <div class="feedback-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                    <p style="font-size:0.85rem; color:var(--text-muted);">${f.commentText}</p>
-                </div>
-            `).join("") : `<p style="color:var(--text-muted);">Client feedbacks will appear here.</p>`;
-
-            if (isUserAdmin && manageList) {
-                manageList.innerHTML = feedbackList.map(f => `
-                    <div class="admin-manage-row">
-                        <span><strong>${f.userName}:</strong> ${f.commentText}</span>
-                        <div class="admin-actions">
-                            <button class="btn-edit-sm" onclick="editFeedback('${f.id}')">Edit</button>
-                            <button class="btn-del-sm" onclick="deleteFeedback('${f.id}')">Delete</button>
-                        </div>
+            grid.innerHTML = '';
+            feedbackList.forEach(f => {
+                grid.innerHTML += `
+                    <div class="feedback-card">
+                        <div class="feedback-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 6px;">"${f.comment}"</p>
+                        <div class="feedback-user">- ${f.user}</div>
                     </div>
-                `).join("");
+                `;
+            });
+
+            const adminBox = document.getElementById('adminFeedbackManageList');
+            if (adminBox) {
+                adminBox.innerHTML = '';
+                feedbackList.forEach(f => {
+                    adminBox.innerHTML += `
+                        <div style="background:#fff; padding:6px 10px; border-radius:6px; border:1px solid var(--border-color); display:flex; justify-content:space-between; align-items:center; font-size:0.85rem;">
+                            <span><b>${f.user}</b>: ${f.comment}</span>
+                            <button onclick="deleteFeedback('${f.id}')" style="background:#ef4444; color:#fff; border:none; padding:3px 8px; border-radius:4px; cursor:pointer; font-size:0.75rem;">Delete</button>
+                        </div>
+                    `;
+                });
             }
         }
 
         window.handleFeedbackSubmit = async function(e) {
             e.preventDefault();
-            const docId = document.getElementById('fDocId').value;
-            const payload = {
-                userName: document.getElementById('fUserName').value.trim(),
-                commentText: document.getElementById('fCommentText').value.trim()
-            };
-            if (docId) {
-                await updateDoc(doc(db, "noor_agency_feedbacks", docId), payload);
-            } else {
-                await addDoc(feedbackCol, payload);
-            }
-            resetFeedbackForm();
-        };
-
-        window.editFeedback = function(id) {
-            const f = feedbackList.find(item => item.id === id);
-            if (!f) return;
-            document.getElementById('fDocId').value = f.id;
-            document.getElementById('fUserName').value = f.userName || "";
-            document.getElementById('fCommentText').value = f.commentText || "";
-            document.getElementById('feedbackSaveBtn').innerText = "Update Feedback";
-            document.getElementById('feedbackCancelBtn').style.display = "inline-block";
-        };
-
-        window.resetFeedbackForm = function() {
-            document.getElementById('feedbackForm').reset();
-            document.getElementById('fDocId').value = "";
-            document.getElementById('feedbackSaveBtn').innerText = "Save Feedback";
-            document.getElementById('feedbackCancelBtn').style.display = "none";
+            const user = document.getElementById('fUserName').value;
+            const comment = document.getElementById('fCommentText').value;
+            try {
+                await addDoc(feedbackCol, { user, comment });
+                alert("Feedback saved!");
+                document.getElementById('feedbackForm').reset();
+            } catch(e){ alert("Error saving feedback"); }
         };
 
         window.deleteFeedback = async function(id) {
-            if (confirm("Delete this feedback?")) {
+            if (confirm("Delete feedback?")) {
                 await deleteDoc(doc(db, "noor_agency_feedbacks", id));
             }
         };
